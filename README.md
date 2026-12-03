@@ -18,9 +18,9 @@ Authority.
 1.  [INTRODUCTION](#10-introduction)
 2.  [SEA LEVEL RISE AND TIDAL BOUNDARY CONDITIONS](#20-sea-level-rise-and-tidal-boundary-conditions)
     1.  [EUSTATIC SEA LEVEL RISE](#21-eustatic-sea-level-rise)
-    2.  [TIDAL SIGNALS IN GULF WATERS] (#22-tidal-signals-in-gulf-waters)
-        1.  [OBSERVED EUSTATIC SEA LEVEL RISE IN GULF WATERS] (#221-observed-eustatic-sea-level-rise-in-gulf-waters)
-        2.  [TIDE GAUGE-SPECIFIC SUBSIDENCE CORRECTIONS] (#222-tide-gauge-specific-subsidence-corrections)
+    2.  [TIDAL SIGNALS IN GULF WATERS](#22-tidal-signals-in-gulf-waters)
+        1.  [OBSERVED EUSTATIC SEA LEVEL RISE IN GULF WATERS](#221-observed-eustatic-sea-level-rise-in-gulf-waters)
+        2.  [TIDE GAUGE-SPECIFIC SUBSIDENCE CORRECTIONS](#222-tide-gauge-specific-subsidence-corrections)
 3.  [INITIAL CONDITIONS AND INPUT
     FILES](#30-initial-conditions-and-input-files)
     1.  [TOPOBATHYMETRIC DIGITAL ELEVATION MODEL
