@@ -100,8 +100,29 @@ available on the CPRA Master Plan GitHub site[^1].
 
 ## 4.0 Precipitation and Tributary Flow Boundary Conditions
 
-### 4.1 
+### 4.1 Future Precipitation Trends in Coastal LA
 
+### 4.2 Observed Precipitation Wetness in Coastal LA
+<caption>
+
+Table 1. Values used in ICM-Morph for landtype classifications.
+</caption>
+
+| **Month** | **Average Monthly Precip (mm) | 2006-2024**  |
+|-----------|--------------------------------|
+|-----------| Wet | Average | Dry |
+| Jan | 162 | 106 |  68 |
+| Feb | 156 |  94 |  61 |
+| Mar | 165 | 100 |  50 |
+| Apr | 190 | 116 |  63 |
+| May | 204 | 141 |  81 |
+| Jun | 200 | 133 |  88 |
+| Jul | 217 | 174 | 119 |
+| Aug | 274 | 155 |  88 |
+| Sep | 212 | 117 |  64 |
+| Oct | 192 |  91 |  28 |
+| Nov | 135 |  70 |  34 |
+| Dec | 192 | 113 |  77 |
 ### 3.2 Landscape Composition/Landtype
 
 Similar to the DEM file, another important dataset for ICM-Morph is the
