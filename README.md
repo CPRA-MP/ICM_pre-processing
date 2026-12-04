@@ -155,18 +155,19 @@ The increasing peak flow threshold was applied as a low-pass filter on future pr
 
 
 
-<caption>
-
 ## 6.0 References
 
 LaHatte, W. C., Tavakoly, A. A., Lytle, S. E., Lewis, J. W., Louisiana. Coastal Protection and Res-toration Authority, United States. Army. Corps of Engineers, Engineer Research and Development Center (U.S.), Coastal and Hydraulics Laboratory (U.S.), & Lowermost Mississippi River Management Program (U.S.). (2023). *Mississippi River climate model–based hydrograph projections at the Tarbert Landing location (Ser. Erdc/chl, tr-23-5).* U.S. Army Engineer Research and Development Center, Coastal and Hydraulics Laboratory.
 
 Lewis, J., Tavakoly, A., Martin, C. & Morre, C. (2019). *Mississippi River and Tributaries Future Flood Conditions.* U.S. Army Corps of Engineers, Mississippi Valley Division, MRG&P Report No. 28.
 
-Reed, D., & White, E. D. (2023). 2023 Coastal Master Plan: Appendix C: Use of Predictive Mod-els in the 2023 Coastal Master Plan. Version 3. (p. 42). Baton Rouge, Louisiana: Coastal Protection and Restoration Authority.
+Reed, D., & White, E. D. (2023). *2023 Coastal Master Plan: Appendix C: Use of Predictive Models in the 2023 Coastal Master Plan.* Version 3. (p. 42). Baton Rouge, Louisiana: Coastal Protection and Restoration Authority.
+
+
+
 
 [^1]: Note that while the 2029 Master Plan utilizes sea level and climate forcing derived from Phase 6 of the Coupled Model Intercomparison Project (CMIP6), the modeling runs conducted by USACE ERDC to develop the Mississippi and Atchafalaya River daily flow hydrographs was conducted prior to CMIP6 data being available. Therefore, the Mississippi and Atchafalaya River daily flow boundary conditions are derived from older CMIP5 data, not CMIP6.
 
 [^2]: Nash-Sutcliffe Efficiency, NSE, can take on values ranging from negative infinity to positive one. An NSE equal to 1.0 indicates that the modeled daily flow perfectly matches the observed flow; an NSE value of 0.0 indicates that it is just as accurate to use the annual mean flow as opposed to using the modeled daily flow; and an NSE value less than one indicates that the model is worse performing than simply taking the average daily flow. 
 
-[^3]: The river gauge at Tarbert Landing is located in the Mississippi River, just downstream of the Old River Control Structure that splits flows between the Mississippi and Atchafalaya River systems. For master plan modeling purposes, the Atchafayala River hydrograph is set equal to $$Q_{atch} = 0.3(Q_{tarbert}/0.7)$$.
+[^3]: The river gauge at Tarbert Landing is located in the Mississippi River, just downstream of the Old River Control Structure that splits flows between the Mississippi and Atchafalaya River systems. For master plan modeling purposes, the Atchafayala River hydrograph is set equal to Qatch = 0.3(Qtarbert/0.7).
