@@ -17,7 +17,7 @@ Authority.
 
 1.  [Introduction](#10-introduction)
 2.  [Sea Level Rise and Tidal Boundary Conditions](#20-sea-level-rise-and-tidal-boundary-conditions)
-    1.  [Eustatic Sea Level Rise](#21-eustatic-sea-level-rise)
+    1.  [Eustatic Sea Level Rise in Gulf Waters](#21-eustatic-sea-level-rise-in-gulf-waters)
     2. [Observed Eustatic Sea Level Rise in Gulf Waters](#22-observed-eustatic-sea-level-rise-in-gulf-waters)
     3.  [Tidal Signals in Gulf Waters](#23-tidal-signals-in-gulf-waters)
         -  [Tide Gauge-specific Subsidence Corrections](#tide-gauge-specific-subsidence-corrections)
@@ -156,7 +156,9 @@ The increasing peak flow threshold was applied as a low-pass filter on future pr
 
 
 <caption>
+
 ## 6.0 References
+
 LaHatte, W. C., Tavakoly, A. A., Lytle, S. E., Lewis, J. W., Louisiana. Coastal Protection and Res-toration Authority, United States. Army. Corps of Engineers, Engineer Research and Development Center (U.S.), Coastal and Hydraulics Laboratory (U.S.), & Lowermost Mississippi River Management Program (U.S.). (2023). *Mississippi River climate model–based hydrograph projections at the Tarbert Landing location (Ser. Erdc/chl, tr-23-5).* U.S. Army Engineer Research and Development Center, Coastal and Hydraulics Laboratory.
 
 Lewis, J., Tavakoly, A., Martin, C. & Morre, C. (2019). *Mississippi River and Tributaries Future Flood Conditions.* U.S. Army Corps of Engineers, Mississippi Valley Division, MRG&P Report No. 28.
