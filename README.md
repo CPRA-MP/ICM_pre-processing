@@ -23,6 +23,8 @@ Authority.
         -  [Tide Gauge-specific Subsidence Corrections](#tide-gauge-specific-subsidence-corrections)
         -  [Treatment of Vertical Land Motion in Master Plan Modeling](#treatment-of-vertical-land-motion-in-master-plan-modeling)
     4.  [Tidal Boundary Conditions with Superimposed Sea Level Rise](#24-tidal-boundary-conditions-with-superimposed-sea-level-rise)
+    5.  [Tropical Storm Surge Boundary Conditions for Landscape Modeling](#25-tropical-storm-surge-boundary-conditions-for-landscape-modeling)
+    6.  [Wind Boundary Conditions](#26-wind-boundary-conditions-for-landscape-modeling)
 3.  [Air and Water Temperature Boundary Conditions](#30-air-and-water-temperature-boundary-conditions)
     1.  [Future Temperature Trends in Coastal LA](#31-future-temperature-trends-in-coastal-la)
     2.  [Observed Air Temperature Climate Norms in Coastal Louisiana](#32-observed-air-temperature-climate-norms-in-coastal-louisiana)
@@ -32,6 +34,8 @@ Authority.
 4.  [Precipitation and Tributary Flow Boundary Conditions](#40-precipitation-and-tributary-flow-boundary-conditions)
     1.  [Future Precipitation Wetness Trends in Coastal LA](#41-future-precipitation-wetness-trends-in-coastal-la)
     2.  [Observed Precipitation Wetness in Coastal LA](#42-observed-precipitation-wetness-in-coastal-la)
+5.  [Mississippi River Flow Boundary Condition](#50-mississippi-river-flow-boundary-condition]
+
 
 ## 1.0 Introduction
 
@@ -39,7 +43,7 @@ Authority.
 ## 2.0 Sea Level Rise and Tidal Boundary Conditions
 
 
-### 2.1 Eustatic Sea Level Rise
+### 2.1 Eustatic Sea Level Rise in Gulf Waters
 
 
 ### 2.2 Observed Eustatic Sea Level Rise in Gulf Waters
@@ -47,7 +51,9 @@ Authority.
 
 ### 2.3 Tidal Signals in Gulf Waters
 
+
 #### Tide gauge-specific Subsidence Corrections
+
 
 #### Treatment of Vertical Land Motion in Master Plan Modeling
 
@@ -55,10 +61,13 @@ Authority.
 ### 2.4 Tidal Boundary Conditions with Superimposed Sea Level Rise
 
 
+### 2.5 Tropical Storm Surge Boundary Conditions for Landscape Modeling
 
 
-All of the raster post-processing Fortran source code files are
-available on the CPRA Master Plan GitHub site[^1].
+### 2.5 Wind Boundary Conditions for Landscape Modeling
+For all future environmental scenarios, the wind timeseries was not adjusted; the observed wind record from 2010 was used for every single year; this year was chosen for the lack of any hurricanes making landfall in coastal Louisiana. Corresponding to this single wind-year, water level deviations in coastal waters that corresponded to wind and frontal passages from 2010 were also used for every year in all future environmental scenarios. Additionally, the seasonal temperature and astronomic tidal fluctuations from 2010 were also repeated each year in all future scenarios.
+
+A gridded wind velocity and direction timeseries was compiled from the North American Regional Reanalysis climate dataset, as documented in [Brown (2017)](https://coastal.la.gov/wp-content/uploads/2017/04/Attachment-C3-26_FINAL_03.08.2017.pdf).
 
 ## 3.0 Air and Water Temperature Boundary Conditions
 
@@ -92,20 +101,27 @@ Wetness class definition:
 </caption>
 
 
-| **Month** | **Wet** | **Average** | **Dry** | | **Wet-rep** | **Ave-rep** | **Dry-rep**  |
-|-----------|---------|-------------|---------|-|-------------|-------------|--------------|
-| **Jan**   | 162     | 106         |  68     | | 164 (2017)  | 105 (2011)  |  64 (2022)   |
-| **Feb**   | 156     |  94         |  61     | | 160 (2012)  |  91 (2019)  |  67 (2022)   |
-| **Mar**   | 165     | 100         |  50     | | 170 (2012)  |  97 (2017)  |  46 (2019)   |
-| **Apr**   | 190     | 116         |  63     | | 180 (2016)  | 118 (2014)  |  70 (2022)   |
-| **May**   | 204     | 141         |  81     | | 193 (2019)  | 142 (2020)  |  86 (2012)   |
-| **Jun**   | 200     | 133         |  88     | | 192 (2019)  | 133 (2018)  |  84 (2011)   |
-| **Jul**   | 217     | 174         | 119     | | 217 (2011)  | 169 (2014)  | 128 (2016)   |
-| **Aug**   | 274     | 155         |  88     | | 272 (2022)  | 148 (2018)  |  97 (2015)   |
-| **Sep**   | 212     | 117         |  64     | | 206 (2008)  | 113 (2014)  |  64 (2022)   |
-| **Oct**   | 192     |  91         |  28     | | 194 (2015)  |  84 (2021)  |  36 (2010)   |
-| **Nov**   | 135     |  70         |  34     | | 129 (2010)  |  70 (2008)  |  36 (2012)   |
-| **Dec**   | 192     | 113         |  77     | | 183 (2006)  | 116 (2014)  |  72 (2011)   |
+| **Month** | **Wet** | **Average** | **Dry** | | **Wet-rep** | **Ave-rep** | **Dry-rep** |
+|-----------|---------|-------------|---------|-|-------------|-------------|-------------|
+| **Jan**   | 162     | 106         |  68     | |164 *(2017)* |105 *(2011)* | 64 *(2022)* |
+| **Feb**   | 156     |  94         |  61     | |160 *(2012)* | 91 *(2019)* | 67 *(2022)* |
+| **Mar**   | 165     | 100         |  50     | |170 *(2012)* | 97 *(2017)* | 46 *(2019)* |
+| **Apr**   | 190     | 116         |  63     | |180 *(2016)* |118 *(2014)* | 70 *(2022)* |
+| **May**   | 204     | 141         |  81     | |193 *(2019)* |142 *(2020)* | 86 *(2012)* |
+| **Jun**   | 200     | 133         |  88     | |192 *(2019)* |133 *(2018)* | 84 *(2011)* |
+| **Jul**   | 217     | 174         | 119     | |217 *(2011)* |169 *(2014)* |128 *(2016)* |
+| **Aug**   | 274     | 155         |  88     | |272 *(2022)* |148 *(2018)* | 97 *(2015)* |
+| **Sep**   | 212     | 117         |  64     | |206 *(2008)* |113 *(2014)* | 64 *(2022)* |
+| **Oct**   | 192     |  91         |  28     | |194 *(2015)* | 84 *(2021)* | 36 *(2010)* |
+| **Nov**   | 135     |  70         |  34     | |129 *(2010)* | 70 *(2008)* | 36 *(2012)* |
+| **Dec**   | 192     | 113         |  77     | |183 *(2006)* |116 *(2014)* | 72 *(2011)* |
+
+## 5.0 Mississippi River Flow Boundary Condition
+Previous modeling conducted for the 2023 Coastal Master Plan used a daily flow hydrograph for the Mississippi and Atchafalaya Rivers that was derived based from [simulation results from continential-scale rainfall-runoff modeling](https://coastal.la.gov/wp-content/uploads/2023/08/B2.3_MississippiRiverHydrographs_June2023_v3.pdf) conducted by the U.S. Army Corps of Engineers (USACE), Engineer Research and Development Center (ERDC), using the Routing Application for Parallel Computation of Discharge (RAPID) Hydraulics and Hydrology model. The simulations utilized datasets from phase five of the [World Climate Research Program (WCRP) Coupled Model Intercomparison Project (CMIP5)](https://www.wcrp-cmip.org/cmip-phases/cmip5/) as forcings to simulate streamflow across the RAPID model domain[^1]. The datasets were comprised of a suite of 16 ensembles utilizing the Intergovernmental Panel on Climate Change (IPCC) Representative Concentration Pathway (RCP) 4.5 and 8.5 scenarios (Lewis et al., 2019 and LaHatte et al., 2023).  
+
+As with ensembles of other climate modeling datasets, the ensemble *as a whole* demonstrates over long timescales the future climate trends that are sensitive to (and driven by) projections of future climate under assumed emissions scenarios. However, on shorter timesscales, or at highly localized locations, any one individual ensemble member may return highly variable and values that may not be well-bounded by realistic/observed magnitudes. For the 2023 Master Plan, this potentially problematic behavior of any one ensemble member was controlled for in the Mississippi River daily flow timeseries by taking a daily average of the entire ensemble. While this returned daily flows that were realistic, stable, and well-bounded by observed values; the ensemble average hydrograph (by definition) was dampened, resulting in reduced peak flowrates during the springtime flood and elevated flows during the annual low flow periods in late summer/fall. Refer to [Reed and White (2023)](https://coastal.la.gov/wp-content/uploads/2023/05/C_UsePredictiveModels_Jan2023_v3.pdf) and [MP23 Supplement Materials B2.4](https://files.mpdap.coastal.la.gov/static/MP2023_AppendixB2_Supplemental_Materials.zip) for further details on the ensemble averaging methods used for the 2023 Master Plan. 
+
+For the 2029 plan, rather than to rely on attenuated river flows from an ensemble averaging approach, a single ensemble member was identified to represent daily river flows in the Mississippi and Atchafalaya Rivers. However, special care was taken to ensure that the single ensemble member was well behaved and would not return unrealistic or unbounded daily flowrates. 
 
 ### 3.2 Landscape Composition/Landtype
 
@@ -210,36 +226,10 @@ regression curve (Figure 2) are provided in Table 4.
 
 <caption>
 ## 6.0 References
+LaHatte, W. C., Tavakoly, A. A., Lytle, S. E., Lewis, J. W., Louisiana. Coastal Protection and Res-toration Authority, United States. Army. Corps of Engineers, Engineer Research and Development Center (U.S.), Coastal and Hydraulics Laboratory (U.S.), & Lowermost Mississippi River Management Program (U.S.). (2023). *Mississippi River climate model–based hydrograph projections at the Tarbert Landing location (Ser. Erdc/chl, tr-23-5).* U.S. Army Engineer Research and Development Center, Coastal and Hydraulics Laboratory.
 
-Baustian, M. M., Reed, D., Visser, J., Duke-Sylvester, S., Snedden, G.,
-Wang, H., DeMarco, K., Foster-Martinez, M., Sharp, L. A., McGinnis, T.,
-& Jarrell, E. (2020). 2023 Coastal Master Plan: Attachment D2:
-ICM-Wetlands, Vegetation, and Soil Model Improvements. Version 2.
-(p. 90). Baton Rouge, Louisiana: Coastal Protection and Restoration
-Authority.
+Lewis, J., Tavakoly, A., Martin, C. & Morre, C. (2019). *Mississippi River and Tributaries Future Flood Conditions.* U.S. Army Corps of Engineers, Mississippi Valley Division, MRG&P Report No. 28.
 
-Couvillion, B. R. (2023). 2023 Coastal Master Plan: Attachment B1:
-Landscape Input Data. Version 5. (p. 43). Baton Rouge, Louisiana:
-Coastal Protection and Restoration Authority.
+Reed, D., & White, E. D. (2023). 2023 Coastal Master Plan: Appendix C: Use of Predictive Mod-els in the 2023 Coastal Master Plan. Version 3. (p. 42). Baton Rouge, Louisiana: Coastal Protection and Restoration Authority.
 
-DeMarco, K., Schoolmaster, D., & Couvillion, B. R. (2023). 2023 Coastal
-Master Plan: Attachment D3: ICM-Wetlands – Submerged Aquatic Vegetation
-(SAV) Updates. Version 02. (pp. 1-58). Baton Rouge, Louisiana: Coastal
-Protection and Restoration Authority.
-
-Fitzpatrick, C., Jankowski, K. L., & Reed, D. (2021). 2023 Coastal
-Master Plan: Attachment B3: Determining Subsidence Rates for Use in
-Predictive Modeling. Version 3. (p. 71). Baton Rouge, Louisiana: Coastal
-Protection and Restoration Authority.
-
-Lindquist, D. C. (2023). 2023 Coastal Master Plan: Attachment C10: 2023
-Habitat Suitability Index (HSI) Model. Version 3. (pp. 1-35). Baton
-Rouge, Louisiana: Coastal Protection and Restoration Authority.
-
-White, E., Meselhe, E., McCorquodale, A., Couvillion, B., Dong, Z.,
-Duke-Sylvester, S. M., & Wang, Y. (2017). 2017 Coastal Master Plan:
-Attachment C3-22: Integrated Compartment Model (ICM) Development
-(pp. 1–49) \[Version Final\]. Coastal Protection and Restoration
-Authority.
-
-[^1]: <https://github.com/CPRA-MP/ICM_MorphRasters>
+[^1]: Note that while the 2029 Master Plan utilizes sea level and climate forcing derived from Phase 6 of the Coupled Model Intercomparison Project (CMIP6), the modeling runs conducted by USACE ERDC to develop the Mississippi and Atchafalaya River daily flow hydrographs was conducted prior to CMIP6 data being available. Therefore, the Mississippi and Atchafalaya River daily flow boundary conditions are derived from older CMIP5 data, not CMIP6.
