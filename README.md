@@ -1,12 +1,12 @@
 Master Plan Future Scenario Boundary Conditions: Pre-processing Routines
 ================
-Eric D. White, Angelina Freeman, Stacy Calhoun Grosch, W. Ben Roth
+Eric D. White, Angelina Freeman, Stacy Calhoun Grosch, & W. Ben Roth
 
 ------------------------------------------------------------------------
 
 Suggested Citation:
 
-White, E.D., Freeman, A., Calhoun Grosch, S. Roth, W.B.
+White, E.D., Freeman, A., Calhoun Grosch, S., and Roth, W.B.
 (2026). 2029 Coastal Master Plan: Future Scenario Boundary Conditions.
 Baton Rouge, Louisiana: Coastal Protection and Restoration
 Authority.
@@ -35,27 +35,6 @@ Authority.
 
 ## 1.0 Introduction
 
-ICM-Morph is a relative elevation model of wetland morphology developed
-specifically for use in coastal Louisiana. ICM-Morph originated in the
-Wetland Morphology model developed for the 2012 Coastal Master Plan and
-was subsequently integrated with other models to form the ICM for the
-2017 Coastal Master Plan (White et al., 2017).
-
-ICM-Morph updates the elevation of wetlands as a function of subsidence,
-erosion and deposition of water bottoms, mineral sediment deposition and
-organic matter accretion of vegetated wetlands, marsh edge erosion.
-Changes to inundation patterns are then modeled as a result of relative
-sea level rise (as modeled by the elevation change model and assumed
-rates of eustatic sea level rise). Inundation stress of vegetated marsh
-areas may lead to chronic stress and ultimately loss of vegetation and
-eventual loss of land to open water. These dynamics will then result in
-changing coastal hydrology (as modeled by ICM-Hydro), which in turn
-impact vegetation coverage (as modeled by ICM-LAVegMod); vegetation
-dynamics subsequently impact organic accretion rates, and the hydrologic
-changes impact mineral sediment deposition. Thus, the parsimonious
-relative elevation change model is the foundation for the morphological
-aspects of the ICM and all other modeling tools used for the development
-of the Louisiana Coastal Master Plan.
 
 ## 2.0 Sea Level Rise and Tidal Boundary Conditions
 
@@ -108,6 +87,7 @@ Wetness class definition:
 ### 4.2 Observed Precipitation Wetness in Coastal LA
 
 <caption>
+
 **Table 1. Observed Average Monthly Precipitation (mm) for Wet/Average/Dry Months from 2006-2024.** *The monthly rainfall totals, in milllimeters, which most closely match these averages were chosen as the representative wet/average/dry month. Years in which the representative monthly rainfall was identified are shown in parantheses.*
 </caption>
 
@@ -141,76 +121,6 @@ Data](http://coastal.la.gov/wp-content/uploads/2023/07/B1_LandscapeInputData_Jul
 This is also a file that is updated at the end of each model year by
 ICM-Morph so that the changing landscape will be used as starting
 conditions for each subsequent model year.
-
-
-
-
-(+1.7%)
-(+2.8%)
-(+2.8%)
-(-5.2%)
-(-5.3%)
-(-4.1%)
-(+0.0%)
-(-0.9%)
-(-3.1%)
-(+1.2%)
-(-4.4%)
-(-4.3%)
-
-(-1.0%)
-(-2.9%)
-(-3.1%)
-(+1.2%)
-(+0.4%)
-(-0.2%)
-(-2.9%)
-(-4.5%)
-(-3.4%)
-(-7.5%)
-(+0.2%)
-(+3.2%)
-
-
-( -7.4%)
-(+10.5%)
-( -7.4%)
-(+11.3%)
-( +5.8%)
-( -4.0%)
-( +7.4%)
-(+10.3%)
-( +0.3%)
-(+24.9%)
-( +4.5%)
-( -6.1%)
-
-
-
-
-
-
-<caption>
-
-Table 1. Values used in ICM-Morph for landtype classifications.
-</caption>
-
-| **Value** | **Landtype**                   |
-|-----------|--------------------------------|
-| 1         | Vegetated wetland              |
-| 2         | Open water                     |
-| 3         | Unvegetated wetland/bareground |
-| 4         | Developed/upland/fastland      |
-| 5         | Flotant marsh                  |
-
-### 3.3 Polders
-
-Leveed areas across the coastal zone were identified and delineated.
-These poldered areas were mapped and are provided as an input file. All
-ICM-Morph pixels that are located within a poldered area are treated as
-developed/upland (landtype=4) and will not have any land change
-processes applied to them (with the exception of elevation change due to
-deep subsidence, as described below).
 
 
 ![A bar plot of CRMS total accretion compared to ICM total accretion
