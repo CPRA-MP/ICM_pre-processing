@@ -17,21 +17,21 @@ Authority.
 
 1.  [Introduction](#10-introduction)
 2.  [Sea Level Rise and Tidal Boundary Conditions](#20-sea-level-rise-and-tidal-boundary-conditions)
-    -  [Eustatic Sea Level Rise](#21-eustatic-sea-level-rise)
-    -  [Tidal Signals in Gulf Waters](#22-tidal-signals-in-gulf-waters)
-        -  [Observed Eustatic Sea Level Rise in Gulf Waters](#221-observed-eustatic-sea-level-rise-in-gulf-waters)
-        -  [Tide Gauge-specific Subsidence Corrections](#222-tide-gauge-specific-subsidence-corrections)
-           -  [Treatment of Vertical Land Motion in Master Plan Modeling](#treatment-of-vertical-land-motion-in-master-plan-modeling)
-    -  [Tidal Boundary Conditions with Superimposed Sea Level Rise](#23-tidal-boundary-conditions-with-superimposed-sea-level-rise)
+    2.1  [Eustatic Sea Level Rise](#21-eustatic-sea-level-rise)
+    2.2 [Observed Eustatic Sea Level Rise in Gulf Waters](#22-observed-eustatic-sea-level-rise-in-gulf-waters)
+    2.3  [Tidal Signals in Gulf Waters](#23-tidal-signals-in-gulf-waters)
+        -  [Tide Gauge-specific Subsidence Corrections](#tide-gauge-specific-subsidence-corrections)
+        -  [Treatment of Vertical Land Motion in Master Plan Modeling](#treatment-of-vertical-land-motion-in-master-plan-modeling)
+    2.4  [Tidal Boundary Conditions with Superimposed Sea Level Rise](#24-tidal-boundary-conditions-with-superimposed-sea-level-rise)
 3.  [Air and Water Temperature Boundary Conditions](#30-air-and-water-temperature-boundary-conditions)
-    -  [Future Temperature Trends in Coastal LA](#31-future-temperature-trends-in-coastal-la)
-    -  [Observed Air Temperature Climate Norms in Coastal Louisiana](#32-observed-air-temperature-climate-norms-in-coastal-louisiana)
-    -  [Observed Water Temperature Norms in Riverine and Estuarine Waters](#33-observed-water-temperature-norms-in-riverine-and-estuarine-waters)
-    -  [Temperature Boundary Conditions with Superimposed Future Temperature Trends](#34-temperature-boundary-conditions-with-superimposed-future-temperature-trends)
-    -  [Potential Evapotranspiration](#35-potential-evapotranspiration)
+    3.1  [Future Temperature Trends in Coastal LA](#31-future-temperature-trends-in-coastal-la)
+    3.2  [Observed Air Temperature Climate Norms in Coastal Louisiana](#32-observed-air-temperature-climate-norms-in-coastal-louisiana)
+    3.3  [Observed Water Temperature Norms in Riverine and Estuarine Waters](#33-observed-water-temperature-norms-in-riverine-and-estuarine-waters)
+    3.4  [Temperature Boundary Conditions with Superimposed Future Temperature Trends](#34-temperature-boundary-conditions-with-superimposed-future-temperature-trends)
+    3.5 [Potential Evapotranspiration](#35-potential-evapotranspiration)
 4.  [Precipitation and Tributary Flow Boundary Conditions](#40-precipitation-and-tributary-flow-boundary-conditions)
-    -  [Future Precipitation Wetness Trends in Coastal LA](#41-future-precipitation-wetness-trends-in-coastal-la)
-    -  [Observed Precipitation Wetness in Coastal LA](#42-observed-precipitation-wetness-in-coastal-la)
+    4.1  [Future Precipitation Wetness Trends in Coastal LA](#41-future-precipitation-wetness-trends-in-coastal-la)
+    4.2  [Observed Precipitation Wetness in Coastal LA](#42-observed-precipitation-wetness-in-coastal-la)
 
 ## 1.0 Introduction
 
@@ -63,19 +63,17 @@ of the Louisiana Coastal Master Plan.
 ### 2.1 Eustatic Sea Level Rise
 
 
-### 2.2 Tidal Signals in Gulf Waters
+### 2.2 Observed Eustatic Sea Level Rise in Gulf Waters
 
 
-#### 2.2.1 Observed Eustatic Sea Level Rise in Gulf Waters
+### 2.3 Tidal Signals in Gulf Waters
 
-
-#### 2.2.2 Tide gauge-specific Subsidence Corrections
-
+#### Tide gauge-specific Subsidence Corrections
 
 #### Treatment of Vertical Land Motion in Master Plan Modeling
 
 
-### 2.3 Tidal Boundary Conditions with Superimposed Sea Level Rise
+### 2.4 Tidal Boundary Conditions with Superimposed Sea Level Rise
 
 
 
