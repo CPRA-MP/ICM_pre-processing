@@ -72,7 +72,7 @@ of the Louisiana Coastal Master Plan.
 #### 2.2.2 Tide gauge-specific Subsidence Corrections
 
 
-#### 2.2.2.1 Treatment of Vertical Land Motion in Master Plan Modeling
+#### Treatment of Vertical Land Motion in Master Plan Modeling
 
 
 ### 2.3 Tidal Boundary Conditions with Superimposed Sea Level Rise
