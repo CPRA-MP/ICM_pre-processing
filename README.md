@@ -15,20 +15,23 @@ Authority.
 
 ## Contents
 
-1.  [INTRODUCTION](#10-introduction)
-2.  [SEA LEVEL RISE AND TIDAL BOUNDARY CONDITIONS](#20-sea-level-rise-and-tidal-boundary-conditions)
-    1.  [EUSTATIC SEA LEVEL RISE](#21-eustatic-sea-level-rise)
-    2.  [TIDAL SIGNALS IN GULF WATERS](#22-tidal-signals-in-gulf-waters)
-        1.  [OBSERVED EUSTATIC SEA LEVEL RISE IN GULF WATERS](#221-observed-eustatic-sea-level-rise-in-gulf-waters)
-        2.  [TIDE GAUGE-SPECIFIC SUBSIDENCE CORRECTIONS](#222-tide-gauge-specific-subsidence-corrections)
-3.  [INITIAL CONDITIONS AND INPUT
-    FILES](#30-initial-conditions-and-input-files)
-    1.  [TOPOBATHYMETRIC DIGITAL ELEVATION MODEL
-        (DEM)](#31-topobathymetric-digital-elevation-model-dem)
-    2.  [LANDSCAPE
-        COMPOSITION/LANDTYPE](#32-landscape-compositionlandtype)
-    3.  [POLDERS](#33-polders)
-6.  [REFERENCES](#60-references)
+1.  [Introduction](#10-introduction)
+2.  [Sea Level Rise and Tidal Boundary Conditions](#20-sea-level-rise-and-tidal-boundary-conditions)
+    -  [Eustatic Sea Level Rise](#21-eustatic-sea-level-rise)
+    -  [Tidal Signals in Gulf Waters](#22-tidal-signals-in-gulf-waters)
+        -  [Observed Eustatic Sea Level Rise in Gulf Waters](#221-observed-eustatic-sea-level-rise-in-gulf-waters)
+        -  [Tide Gauge-specific Subsidence Corrections](#222-tide-gauge-specific-subsidence-corrections)
+           -  [Treatment of Vertical Land Motion in Master Plan Modeling](#treatment-of-vertical-land-motion-in-master-plan-modeling)
+    -  [Tidal Boundary Conditions with Superimposed Sea Level Rise](#23-tidal-boundary-conditions-with-superimposed-sea-level-rise)
+3.  [Air and Water Temperature Boundary Conditions](#30-air-and-water-temperature-boundary-conditions)
+    -  [Future Temperature Trends in Coastal LA](#31-future-temperature-trends-in-coastal-la)
+    -  [Observed Air Temperature Climate Norms in Coastal Louisiana](#32-observed-air-temperature-climate-norms-in-coastal-louisiana)
+    -  [Observed Water Temperature Norms in Riverine and Estuarine Waters](#33-observed-water-temperature-norms-in-riverine-and-estuarine-waters)
+    -  [Temperature Boundary Conditions with Superimposed Future Temperature Trends](#34-temperature-boundary-conditions-with-superimposed-future-temperature-trends)
+    -  [Potential Evapotranspiration](#35-potential-evapotranspiration)
+4.  [Precipitation and Tributary Flow Boundary Conditions](#40-precipitation-and-tributary-flow-boundary-conditions)
+    -  [Future Precipitation Wetness Trends in Coastal LA](#41-future-precipitation-wetness-trends-in-coastal-la)
+    -  [Observed Precipitation Wetness in Coastal LA](#42-observed-precipitation-wetness-in-coastal-la)
 
 ## 1.0 Introduction
 
@@ -99,31 +102,32 @@ available on the CPRA Master Plan GitHub site[^1].
 
 
 ## 4.0 Precipitation and Tributary Flow Boundary Conditions
+Wetness class definition:
 
-### 4.1 Future Precipitation Trends in Coastal LA
+
+### 4.1 Future Precipitation Wetness Trends in Coastal LA
 
 ### 4.2 Observed Precipitation Wetness in Coastal LA
-<caption>
 
-**Table 1. Observed Average Monthly Precipitation (mm) for Wet/Average/Dry Months from 2006-2024.** 
-The monthly rainfall totals, in milllimeters, which most closely match these averages were chosen as the representative wet/average/dry month. Years in which the representative monthly rainfall was identified are shown in parantheses.
+<caption>
+**Table 1. Observed Average Monthly Precipitation (mm) for Wet/Average/Dry Months from 2006-2024.** *The monthly rainfall totals, in milllimeters, which most closely match these averages were chosen as the representative wet/average/dry month. Years in which the representative monthly rainfall was identified are shown in parantheses.*
 </caption>
 
 
 | **Month** | **Wet** | **Average** | **Dry** | | **Wet-rep** | **Ave-rep** | **Dry-rep**  |
 |-----------|---------|-------------|---------|-|-------------|-------------|--------------|
-| **Jan**   | 162     | 106         |  68     |-| 164 (2017)  | 105 (2011)  |  64 (2022)   |
-| **Feb**   | 156     |  94         |  61     |-| 160 (2012)  |  91 (2019)  |  67 (2022)   |
-| **Mar**   | 165     | 100         |  50     |-| 170 (2012)  |  97 (2017)  |  46 (2019)   |
-| **Apr**   | 190     | 116         |  63     |-| 180 (2016)  | 118 (2014)  |  70 (2022)   |
-| **May**   | 204     | 141         |  81     |-| 193 (2019)  | 142 (2020)  |  86 (2012)   |
-| **Jun**   | 200     | 133         |  88     |-| 192 (2019)  | 133 (2018)  |  84 (2011)   |
-| **Jul**   | 217     | 174         | 119     |-| 217 (2011)  | 169 (2014)  | 128 (2016)   |
-| **Aug**   | 274     | 155         |  88     |-| 272 (2022)  | 148 (2018)  |  97 (2015)   |
-| **Sep**   | 212     | 117         |  64     |-| 206 (2008)  | 113 (2014)  |  64 (2022)   |
-| **Oct**   | 192     |  91         |  28     |-| 194 (2015)  |  84 (2021)  |  36 (2010)   |
-| **Nov**   | 135     |  70         |  34     |-| 129 (2010)  |  70 (2008)  |  36 (2012)   |
-| **Dec**   | 192     | 113         |  77     |-| 183 (2006)  | 116 (2014)  |  72 (2011)   |
+| **Jan**   | 162     | 106         |  68     | | 164 (2017)  | 105 (2011)  |  64 (2022)   |
+| **Feb**   | 156     |  94         |  61     | | 160 (2012)  |  91 (2019)  |  67 (2022)   |
+| **Mar**   | 165     | 100         |  50     | | 170 (2012)  |  97 (2017)  |  46 (2019)   |
+| **Apr**   | 190     | 116         |  63     | | 180 (2016)  | 118 (2014)  |  70 (2022)   |
+| **May**   | 204     | 141         |  81     | | 193 (2019)  | 142 (2020)  |  86 (2012)   |
+| **Jun**   | 200     | 133         |  88     | | 192 (2019)  | 133 (2018)  |  84 (2011)   |
+| **Jul**   | 217     | 174         | 119     | | 217 (2011)  | 169 (2014)  | 128 (2016)   |
+| **Aug**   | 274     | 155         |  88     | | 272 (2022)  | 148 (2018)  |  97 (2015)   |
+| **Sep**   | 212     | 117         |  64     | | 206 (2008)  | 113 (2014)  |  64 (2022)   |
+| **Oct**   | 192     |  91         |  28     | | 194 (2015)  |  84 (2021)  |  36 (2010)   |
+| **Nov**   | 135     |  70         |  34     | | 129 (2010)  |  70 (2008)  |  36 (2012)   |
+| **Dec**   | 192     | 113         |  77     | | 183 (2006)  | 116 (2014)  |  72 (2011)   |
 
 ### 3.2 Landscape Composition/Landtype
 
