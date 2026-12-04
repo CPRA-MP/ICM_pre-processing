@@ -34,7 +34,7 @@ Authority.
 4.  [Precipitation and Tributary Flow Boundary Conditions](#40-precipitation-and-tributary-flow-boundary-conditions)
     1.  [Future Precipitation Wetness Trends in Coastal LA](#41-future-precipitation-wetness-trends-in-coastal-la)
     2.  [Observed Precipitation Wetness in Coastal LA](#42-observed-precipitation-wetness-in-coastal-la)
-5.  [Mississippi River Flow Boundary Condition](#50-mississippi-river-flow-boundary-condition]
+5.  [Mississippi River Flow Boundary Condition](#50-mississippi-river-flow-boundary-condition)
 
 
 ## 1.0 Introduction
@@ -55,6 +55,9 @@ Authority.
 #### Tide gauge-specific Subsidence Corrections
 
 
+#### Representative Tidal Conditions
+ Additionally, the seasonal temperature and astronomic tidal fluctuations from 2010 were also repeated each year in all future scenarios.
+
 #### Treatment of Vertical Land Motion in Master Plan Modeling
 
 
@@ -65,9 +68,11 @@ Authority.
 
 
 ### 2.5 Wind Boundary Conditions for Landscape Modeling
-For all future environmental scenarios, the wind timeseries was not adjusted; the observed wind record from 2010 was used for every single year; this year was chosen for the lack of any hurricanes making landfall in coastal Louisiana. Corresponding to this single wind-year, water level deviations in coastal waters that corresponded to wind and frontal passages from 2010 were also used for every year in all future environmental scenarios. Additionally, the seasonal temperature and astronomic tidal fluctuations from 2010 were also repeated each year in all future scenarios.
+For all future environmental scenarios, a single gridded representative wind timeseries was used. Observed 4-hour wind records from calendar year 2010 is used as the *representive wind year*. This representative year is repeated for all future scneario years; so while the 4-hourly wind velocities and directions change from one timestep to the next, every year uses the same wind timeseries. Calendar year 2010 was chosen for the lack of any hurricanes making landfall in coastal Louisiana; so that these winds represent normal/quiescent/non-cyclone periods. 
 
-A gridded wind velocity and direction timeseries was compiled from the North American Regional Reanalysis climate dataset, as documented in [Brown (2017)](https://coastal.la.gov/wp-content/uploads/2017/04/Attachment-C3-26_FINAL_03.08.2017.pdf).
+This *representative wind year* (using calendar year 2010 data) corresponds to the same [representative year that is used for tidal water levels in the Gulf boundary](#representative-tidal-conditions). As the Gulf water levels deviate from a purely astronmic tidal forcing due to wind and frontal events, the *representative wind year* therefore will match the atmospheric forcings that are implicit in the *representative tidal conditions*.
+
+The 2010 gridded wind velocity and direction timeseries used as the *representative wind year*  was compiled from the North American Regional Reanalysis climate dataset, as documented in [Brown (2017)](https://coastal.la.gov/wp-content/uploads/2017/04/Attachment-C3-26_FINAL_03.08.2017.pdf).
 
 ## 3.0 Air and Water Temperature Boundary Conditions
 
@@ -117,112 +122,30 @@ Wetness class definition:
 | **Dec**   | 192     | 113         |  77     | |183 *(2006)* |116 *(2014)* | 72 *(2011)* |
 
 ## 5.0 Mississippi River Flow Boundary Condition
-Previous modeling conducted for the 2023 Coastal Master Plan used a daily flow hydrograph for the Mississippi and Atchafalaya Rivers that was derived based from [simulation results from continential-scale rainfall-runoff modeling](https://coastal.la.gov/wp-content/uploads/2023/08/B2.3_MississippiRiverHydrographs_June2023_v3.pdf) conducted by the U.S. Army Corps of Engineers (USACE), Engineer Research and Development Center (ERDC), using the Routing Application for Parallel Computation of Discharge (RAPID) Hydraulics and Hydrology model. The simulations utilized datasets from phase five of the [World Climate Research Program (WCRP) Coupled Model Intercomparison Project (CMIP5)](https://www.wcrp-cmip.org/cmip-phases/cmip5/) as forcings to simulate streamflow across the RAPID model domain[^1]. The datasets were comprised of a suite of 16 ensembles utilizing the Intergovernmental Panel on Climate Change (IPCC) Representative Concentration Pathway (RCP) 4.5 and 8.5 scenarios (Lewis et al., 2019 and LaHatte et al., 2023).  
+Previous modeling conducted for the 2023 Coastal Master Plan used a daily flow hydrograph for the Mississippi and Atchafalaya Rivers that was derived from [simulation results from continential-scale rainfall-runoff modeling](https://coastal.la.gov/wp-content/uploads/2023/08/B2.3_MississippiRiverHydrographs_June2023_v3.pdf) conducted by the U.S. Army Corps of Engineers (USACE), Engineer Research and Development Center (ERDC), using the Routing Application for Parallel Computation of Discharge (RAPID) Hydraulics and Hydrology model. The simulations utilized datasets from phase five of the [World Climate Research Program (WCRP) Coupled Model Intercomparison Project (CMIP5)](https://www.wcrp-cmip.org/cmip-phases/cmip5/) as forcings to simulate streamflow across the RAPID model domain[^1]. The datasets were comprised of a suite of 16 ensembles utilizing the Intergovernmental Panel on Climate Change (IPCC) Representative Concentration Pathway (RCP) 4.5 and 8.5 scenarios (Lewis et al., 2019 and LaHatte et al., 2023).  
 
-As with ensembles of other climate modeling datasets, the ensemble *as a whole* demonstrates over long timescales the future climate trends that are sensitive to (and driven by) projections of future climate under assumed emissions scenarios. However, on shorter timesscales, or at highly localized locations, any one individual ensemble member may return highly variable and values that may not be well-bounded by realistic/observed magnitudes. For the 2023 Master Plan, this potentially problematic behavior of any one ensemble member was controlled for in the Mississippi River daily flow timeseries by taking a daily average of the entire ensemble. While this returned daily flows that were realistic, stable, and well-bounded by observed values; the ensemble average hydrograph (by definition) was dampened, resulting in reduced peak flowrates during the springtime flood and elevated flows during the annual low flow periods in late summer/fall. Refer to [Reed and White (2023)](https://coastal.la.gov/wp-content/uploads/2023/05/C_UsePredictiveModels_Jan2023_v3.pdf) and [MP23 Supplement Materials B2.4](https://files.mpdap.coastal.la.gov/static/MP2023_AppendixB2_Supplemental_Materials.zip) for further details on the ensemble averaging methods used for the 2023 Master Plan. 
+As with ensembles of other climate modeling datasets, the ensemble *as a whole* demonstrated, over long timescales, future climate trends sensitive to (and driven by) projections of future climate under assumed emissions scenarios. However, on shorter timesscales, or at highly localized locations, any one individual ensemble member may return highly variable values that may not be well-bounded by realistic/observed magnitudes. For the 2023 Master Plan, this potentially problematic behavior of any one ensemble member was controlled for in the Mississippi River daily flow timeseries by taking a daily average of the entire ensemble. While this returned daily flows that were realistic, stable, and well-bounded by observed values, the resulting ensemble average hydrograph was dampened, with reduced peak flowrates during the springtime flood and elevated flows during the annual low flow periods in late summer/fall. Refer to [Reed and White (2023)](https://coastal.la.gov/wp-content/uploads/2023/05/C_UsePredictiveModels_Jan2023_v3.pdf) and [MP23 Supplement Materials B2.4](https://files.mpdap.coastal.la.gov/static/MP2023_AppendixB2_Supplemental_Materials.zip) for further details on the ensemble averaging methods used for the 2023 Master Plan. 
 
-For the 2029 plan, rather than to rely on attenuated river flows from an ensemble averaging approach, a single ensemble member was identified to represent daily river flows in the Mississippi and Atchafalaya Rivers. However, special care was taken to ensure that the single ensemble member was well behaved and would not return unrealistic or unbounded daily flowrates. 
+For the 2029 plan, rather than to rely on an ensemble averaging approach (with the resulting attenuated flow hydrograph), a single *representative* ensemble member was identified to represent daily river flows in the Mississippi and Atchafalaya Rivers. Special care was taken in identifying the *representative ensemble member* to ensure that the single ensemble member was well behaved and would returned realistic and well-bounded daily flowrates. The application of the RAPID model included hindcast (1950 – 2005) and forecast (2006 – 2099) periods and the *representative ensemble member* was selected by comparing each ensemble member's hindcast to [observed daily flows recorded at Tarbert Landing](https://rivergages.mvr.usace.army.mil/WaterControl/stationinfo2.cfm?sid=01100Q).  Comparisons were made between the hindcast and observed datasets which looked at: a visual comparison of flow duration curves (after LaHatte et al., 2023), differnces between observed and modeled descriptive annual statistics (mean, median, maximum, minimum, and standard deviation), daily Nash-Sutcliffe Efficiency (NSE)[^2] for each year of the hindcast, as well as an examination of the total volumetric flow flux within the river each year. No single ensemble member performed best across all of these metrics. However, it was determined that GFDL-ESM2G was the best performing ensemble member when looking across these multiple metrics.
 
-### 3.2 Landscape Composition/Landtype
+Whereas the above analysis identified the RAPID ensemble member that performed the closest to observed records over a hindcast period, all ensemble members still returned, on occassion, unreasonablly high daily flowrates that exceeded the bounds of any observed flowrate from the historic record. To account for this, a low-pass filter was developed to cap any RAPID ensemble member flowrates from exceeding the observed daily maximum flowrate. The observed daily maximum flowrate threshold was derived from the hindcast period of record (1950-2024), and was assumed to be an appropriate low-pass filter to any ensemble member *during the hindcast period*. However, applying the same filter for future projection years would enforce an assumption of stationarity on annual peak flows; potentially removing any climate signals from the future projections. Therefore, information from the entire ensemble was used to estimate the nonstationarity of peak flows at Tarbert Landing across multiple decades.
 
-Similar to the DEM file, another important dataset for ICM-Morph is the
-landscape composition. This refers to the land/water status of each
-ICM-Morph pixel. In fact, ICM-Morph does not just differentiate between
-land and water, but also further defines the land into: vegetated
-wetland, unvegetated wetland, developed land/upland/fastlands, and
-flotant marsh (Table 1). Like the DEM, the methodology for developing
-the initial conditions version of this file is provided in [Attachment
-B1: Landscape Input
-Data](http://coastal.la.gov/wp-content/uploads/2023/07/B1_LandscapeInputData_Jul2023_v5.pdf).
-This is also a file that is updated at the end of each model year by
-ICM-Morph so that the changing landscape will be used as starting
-conditions for each subsequent model year.
-
-
-![A bar plot of CRMS total accretion compared to ICM total accretion
-coastwide average. Active deltaic accretion was greatest, followed by
-average delta plain accretion, and lastly average chenier plain
-accretion. Average active deltaic accretion included both fresh and
-intermediate marsh
-values.](https://github.com/CPRA-MP/ICM_Morph/blob/ICM_Morph_scg/ICM-WetlandMorph_Figs/ICM-WetlandMorph-Fig1.png)  
+To account for nonstationarity and reduce the peaks greater than maximum observed flow, a long-term peak flow assessment was conducted by plotting the yearly maximum for the observed dataset along with the yearly maximum for the average of all 16 ensembles. A trendline equation for each dataset was generated to assess the rate of change (slope) for the flow, which will inform potential maximum flow for the future projection period beyond the observed data (i.e., 2025 to 2100). The graph along with the trendlines and their respective equations are displayed in the following figure.
+![A graph from 1955 thruogh 2100 showing the annual maximum daily flowrate from all 16 RABID ensemble members. The increasing trendline from 2025 through 2100 shows the projected nonstationarity of peak flowrates in the Mississippi River under RCP4.5.](https://github.com/CPRA-MP/ICM_Morph/blob/ICM_pre-processing/ICM_pre-processing_Figs/rcp4.5-ensemble-peak-flows.png)  
 <caption>
 
-**Figure 1.** Calibration of total accretion using three different
-quartiles for organic matter accumulation rates.
+**Figure 1. Observed and modeled mean peak flow with corresponding linear regression output.** *The slope of the peak flow trendline from 2025 through 2100 was used to increase the peak flow threshold used as a low-pass filter*.
 </caption>
 
-Future improvements to ICM-Morph could allow for the OMAR quartile
-selection to be made by model ecoregion, allowing for greater spatial
-heterogeneity with how ICM-Morph models organic accretionary processes.
-For 2023, all ecoregions are assigned the median OMAR rates based on
-Figure 1.
+The increasing peak flow threshold was applied as a low-pass filter on future projections (from 2025 through 2100) on the GFDL-ESM2G, which was the selected *representative ensemble member* daily flow hydrograph for the Mississippi River at Tarbert Landing. The full record of daily flows used as the upstream boundary condition for the 2029 Master Plan future scenarios is shown in the figure below. Note that this hydrograph at Tarbert Landing was then adjusted in the model input files to represent the 70/30 flow split[^3] between the Mississippi River and Atchafalaya River systems.
 
-
-Per the recommendations provided in Baustian et al. (2020), inundation
-depth thresholds are calculated for each landscape pixel to determine
-whether chronic inundation exists at a given location, which would
-result in the inability for vegetated wetland to persist. As stated in
-Appendix A of Baustian et al. (2020):
-
-> The upper limit for vegetation occurrence can be defined as occurring
-> at the upper bound of the 95th or 99th percentile confidence interval
-> of the observed inundation depths, which varies as a function of the
-> observed salinity at the same location over the same time frame. More
-> specifically, this is the 97.5th and 99.5th quantile, respectively of
-> the annual mean depth-salinity data pairs in CRMS from 2010 through
-> 2017 and was calculated from a quantile regression analysis (Bolker,
-> 2008) using the R statistical software (R Core Team, 2019). The 99.5th
-> quantile of the data set was recommended as the water depth limitation
-> which varies by salinity for vegetation occurrence. The depth limit,
-> DL, at a given salinity, S, is:
-
-$$DL_S = \mu_{depth,S} + Z * \sigma_{depth, S}$$
-
-<div align="right">
-
+![A daily timeseries graph of Mississippi River flowrates at Tarbert Landing, showing a fluctuating hydrogaph with minimum daily values occassionally lower than the observed historic minimum flowrate. Some years have high peak flows during the flood stage that exceed the observed historic maximum flows. These high flows increase in magnitude over time given the nonstationarity of runoff volumes in future climates.](https://github.com/CPRA-MP/ICM_Morph/blob/ICM_pre-processing/ICM_pre-processing_Figs/gfdl-esm2g_rcp4.5_daily_hydrograph.png)  
 <caption>
 
-Eq. 1
+**Figure 2. The daily flow hydrograph in the Mississippi River at Tarbert Landing used for MP29 Future Scenarios.** *This hydrograph was developed by applying a nonstationary maximum filter on daily flows on the representative ensemble member, GFDL-ESM2G.* .
 </caption>
 
-</div>
 
-$$\mu_{depth,S} = \beta_0 +\beta_1 * S$$
-
-<div align="right">
-
-<caption>
-
-Eq. 2
-</caption>
-
-</div>
-
-$$\sigma_{depth, S} = \beta_2 + \beta_3e^{\beta_4*S}$$
-
-<div align="right">
-
-<caption>
-
-Eq. 3
-</caption>
-
-</div>
-
-> where a quantile regression was used to determine the mean and
-> standard deviation of inundation depths as a function of salinity,
-> $\mu_{depth,S}$ and $\sigma_{depth, S}$ , respectively. The upper
-> bounds on the 95th and 99th percentile confidence intervals are
-> calculated with Z<sub>95</sub> = 1.96 and Z<sub>99.5</sub> = 2.576,
-> respectively.
-
-So as to have flexibility with defining the salinity-inundation depth
-threshold curve, the parameter values for $\beta_0$, $\beta_1$,
-$\beta_2$, $\beta_3$, $\beta_4$, and $Z_{pct}$ are all provided as input
-variables (written by **ICM.py** into the input parameters control text
-file) read into the program during **preprocessing**. The values
-selected by Baustian et al. (2020), representing the 99.5th percentile
-regression curve (Figure 2) are provided in Table 4.
 
 <caption>
 ## 6.0 References
@@ -233,3 +156,7 @@ Lewis, J., Tavakoly, A., Martin, C. & Morre, C. (2019). *Mississippi River and T
 Reed, D., & White, E. D. (2023). 2023 Coastal Master Plan: Appendix C: Use of Predictive Mod-els in the 2023 Coastal Master Plan. Version 3. (p. 42). Baton Rouge, Louisiana: Coastal Protection and Restoration Authority.
 
 [^1]: Note that while the 2029 Master Plan utilizes sea level and climate forcing derived from Phase 6 of the Coupled Model Intercomparison Project (CMIP6), the modeling runs conducted by USACE ERDC to develop the Mississippi and Atchafalaya River daily flow hydrographs was conducted prior to CMIP6 data being available. Therefore, the Mississippi and Atchafalaya River daily flow boundary conditions are derived from older CMIP5 data, not CMIP6.
+
+[^2]Nash-Sutcliffe Efficiency, NSE, can take on values ranging from negative infinity to positive one. An NSE equal to 1.0 indicates that the modeled daily flow perfectly matches the observed flow; an NSE value of 0.0 indicates that it is just as accurate to use the annual mean flow as opposed to using the modeled daily flow; and an NSE value less than one indicates that the model is worse performing than simply taking the average daily flow. 
+
+[^3]The river gauge at Tarbert Landing is located in the Mississippi River, just downstream of the Old River Control Structure that splits flows between the Mississippi and Atchafalaya River systems. For master plan modeling purposes, the Atchafayala River hydrograph is set equal to $$Q_atch = 0.3(Q_tarbert/0.7)$$.
