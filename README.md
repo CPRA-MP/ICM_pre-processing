@@ -131,7 +131,7 @@ For the 2029 plan, rather than to rely on an ensemble averaging approach (with t
 ![A graph showing the deviation from the longterm mean for each year of the hindcast period years for minimum, average, and maximum flows. Years with particularly good match between the hindcast ensemble member and the observed have near-zero anomalies, and correspondingly high values for NSE.](https://github.com/CPRA-MP/ICM_pre-processing/blob/main/ICM_pre-processing_Figs/gfdl-esm2g_rcp4.5_flow_anomalies.png) 
 <caption>
 
-**Figure 1. Comparison of GFDL-ESM2G annual minimum, average, and maximum flowrates to the observed record.** *The percent anomaly value shows the magnitude of how much error GFDL-ESM2G shows, as compared to the observed data. Years with near-zero anomalies indicate strong model-to-observed match; values with postive anomalies indicate years where the model overpredicted, and years with negative anomalies indicate years where the model underpredicted flowrates. The daily NSE values for each hindcast year are also shown; values greater than 1.0 indicate years when GFDL-ESM2G performed better than the simply taking the longterm mean of the observed record.*.
+**Figure 1. Comparison of GFDL-ESM2G annual minimum, average, and maximum flowrates to the observed record.** *The percent anomaly value shows the magnitude of how much error GFDL-ESM2G shows, as compared to the observed data. Years with near-zero anomalies indicate strong model-to-observed match; values with postive anomalies indicate years where the model overpredicted, and years with negative anomalies indicate years where the model underpredicted flowrates. The daily NSE values for each hindcast year are also shown; values greater than 1.0 indicate years when GFDL-ESM2G performed better than the simply taking the longterm mean of the observed record.*
 </caption>
 
 
@@ -142,7 +142,7 @@ To account for nonstationarity and reduce the peaks greater than maximum observe
 ![A graph from 1955 thruogh 2100 showing the annual maximum daily flowrate from all 16 RABID ensemble members. The increasing trendline from 2025 through 2100 shows the projected nonstationarity of peak flowrates in the Mississippi River under RCP4.5.](https://github.com/CPRA-MP/ICM_pre-processing/blob/main/ICM_pre-processing_Figs/rcp4.5-ensemble-peak-flows.png)  
 <caption>
 
-**Figure 2. Observed and modeled mean peak flow with corresponding linear regression output.** *The slope of the peak flow trendline from 2025 through 2100 was used to increase the peak flow threshold used as a low-pass filter*.
+**Figure 2. Observed and modeled mean peak flow with corresponding linear regression output.** *The slope of the peak flow trendline from 2025 through 2100 was used to increase the peak flow threshold used as a low-pass filter.*
 </caption>
 
 The increasing peak flow threshold was applied as a low-pass filter on future projections (from 2025 through 2100) on the GFDL-ESM2G, which was the selected *representative ensemble member* daily flow hydrograph for the Mississippi River at Tarbert Landing. The full record of daily flows used as the upstream boundary condition for the 2029 Master Plan future scenarios is shown in the figure below. Note that this hydrograph at Tarbert Landing was then adjusted in the model input files to represent the 70/30 flow split[^3] between the Mississippi River and Atchafalaya River systems.
@@ -150,7 +150,7 @@ The increasing peak flow threshold was applied as a low-pass filter on future pr
 ![A daily timeseries graph of Mississippi River flowrates at Tarbert Landing, showing a fluctuating hydrogaph with minimum daily values occassionally lower than the observed historic minimum flowrate. Some years have high peak flows during the flood stage that exceed the observed historic maximum flows. These high flows increase in magnitude over time given the nonstationarity of runoff volumes in future climates.](https://github.com/CPRA-MP/ICM_pre-processing/blob/main/ICM_pre-processing_Figs/gfdl-esm2g_rcp4.5_daily_hydrograph.png)  
 <caption>
 
-**Figure 3. The daily flow hydrograph in the Mississippi River at Tarbert Landing used for MP29 Future Scenarios.** *This hydrograph was developed by applying a nonstationary maximum filter on daily flows on the representative ensemble member, GFDL-ESM2G.* .
+**Figure 3. The daily flow hydrograph in the Mississippi River at Tarbert Landing used for MP29 Future Scenarios.** *This hydrograph was developed by applying a nonstationary maximum filter on daily flows on the representative ensemble member, GFDL-ESM2G.* 
 </caption>
 
 
